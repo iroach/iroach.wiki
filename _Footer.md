@@ -1,1 +1,1 @@
-My custom footer
+[[Home]]
